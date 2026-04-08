@@ -62,7 +62,7 @@ export default function UserPortal() {
             value={email}
             onChange={(e) => setEmail(e.target.value)}
             placeholder="Enter your email address..."
-            className="w-full pl-5 pr-14 py-4 rounded-xl border border-gray-300 shadow-sm focus:ring-2 focus:ring-blue-500 focus:border-blue-500 outline-none text-lg transition-all"
+            className="w-full pl-5 pr-14 py-4 rounded-xl border border-gray-300 shadow-sm focus:ring-2 focus:ring-blue-500 focus:border-blue-500 outline-none text-lg text-gray-900 placeholder-gray-400 transition-all"
             required
           />
           <button
